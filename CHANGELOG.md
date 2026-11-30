@@ -6,6 +6,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 ### Changed
+- Trigger key should be an exact match.
 - Thumbnail image should inherit display aspect ratio.
 - Use higher quality resampling when downscaling thumbnail image.
 
