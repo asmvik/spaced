@@ -46,7 +46,6 @@ macho_header :: (target: string) -> Mach_O_Image_Header {
 
     for 0..image_count-1 {
         name := to_string(_dyld_get_image_name(it));
-        if !name continue;
         if target == name return .{
             _dyld_get_image_vmaddr_slide(it),
             _dyld_get_image_header(it)
